@@ -68,7 +68,6 @@ So, to measure a relative error, we can use a formula
 
 Real part of this result is the relative error, which should be optimized to a minimal value
 
-================================================================================================================================================
 
 ## 2 Experiment. de Sitter double star experiment
 
@@ -88,11 +87,8 @@ Difference with the first experinent is what we assume ideal x_dif to be zero, s
 
 Real part of this result is the relative error, which should be optimized to a minimal value
 
-================================================================================================================================================
+Those were two experiments for special relativity. Another two experiments for general relativity are the same in principle, only working with ideal photon acceleration, instead of speed. 
 
-It were two experiments for special relativity. Another two experiments for general relativity are the same in principle, only working with ideal photon acceleration, instead of speed. 
-
-================================================================================================================================================
 ## 3 Experiment.  Stationary Michelson–Morley equipment in universal acceleration field
 
 First experiment resembling a Michelson–Morley experiment, but for gravitational acceleration. We assume stationary system emitting light and interacting with ether acceleration. We assume light inherit the acceleration of the source in ballistic manner, so for stationary equipment acceleration for light would be zero. 
@@ -148,7 +144,6 @@ And again, we except the ideal case to be x_dif = dx_scenarios, so
 
 Real part of this result is the relative error, which should be optimized to a minimal value
 
-================================================================================================================================================
 ## 4 experiment. Eddington experiment
 
 In this version on Eddington experiment we will work on the assumption what light, emitted by some stationary source (for example star), travel in full syncronization with an acceleration of the local ether. Only instead of using gravitational lensing mechanic, we put light in the straight line in the universal acceleration vector field
@@ -177,8 +172,6 @@ So we assume zero x_dif to be the best case scenario, we can calculate relative 
     relative_error_4 = x_dif / dx_scenarios = 2 / (light_acceleration * t**2) * (V_dif / s) * ( e**(s*(t - t0)) - e**(s * -t0) ) 
 
 Real part of this result is the relative error, which should be optimized to a minimal value
-
-================================================================================================================================================
 
 Optimization of the function and coefficients
 
